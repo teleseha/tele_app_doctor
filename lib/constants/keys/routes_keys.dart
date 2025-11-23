@@ -1,0 +1,11 @@
+const String routeFingerPrint = '/finger-print';
+const String routeLogin = '/login';
+const String routeProfiles = '/profiles';
+const String routeHome = '/home';
+const String routeCreateDoctor = '/createDoctor';
+const String routeSuccess = '/success';
+const String routeDocuments = '/documents';
+const String routeAppointments = '/appointments';
+const String routeVideoCall = '/videoCall';
+const String routeSecurity = '/routeSecurity';
+const String routeTechnicalSupport = '/routeTechnicalSupport';

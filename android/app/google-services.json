@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1014102616538",
+    "project_id": "telesehadoctor",
+    "storage_bucket": "telesehadoctor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014102616538:android:db9f2ac344957ebc4791c8",
+        "android_client_info": {
+          "package_name": "com.example.doctor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_OeBZcrwnZEdnHYUN68IAJmwvc5FAs9Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
